@@ -1,6 +1,7 @@
 {
   "client_urls": [
-    "https://images.habbo.com/gordon/flash-assets-PRODUCTION-202610210900-108929075/"
+    "https://images.habbo.com/gordon/flash-assets-PRODUCTION-202610210900-108929075/",
+    "https://images.habbo.com/gordon/flash-assets-PRODUCTION-202611031958-150051680/"
   ],
   "handitems": [
     1,
@@ -279,6 +280,7 @@
     313,
     314,
     315,
+    317,
     667
   ],
   "initialized": true
