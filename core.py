@@ -260,9 +260,12 @@ FRONT_LEFT_ORDER = ("sd", "rh", "bd", "lh", "hd", "it")        # dir 4: de frent
 BEHIND_ORDER = ("sd", "rh", "it", "bd", "lh", "hd")            # dir 5, 6, 7
 ORDERS = {0: ARMS_FRONT_ORDER, 1: PROFILE_ORDER, 2: ARMS_FRONT_ORDER, 3: ARMS_FRONT_ORDER,
           4: FRONT_LEFT_ORDER, 5: BEHIND_ORDER, 6: BEHIND_ORDER, 7: BEHIND_ORDER}
-# Al sujetar (crr) de lado (dir 0 y 1) los dedos se enroscan sobre el objeto: la mano va delante.
-# Al beber no: el vaso está en los labios y la mano lo taparía.
-GRIP_ORDERS = {0: ("sd", "bd", "hd", "lh", "it", "rh"), 1: ("sd", "lh", "bd", "hd", "it", "rh")}
+# Al SUJETAR (crr), en las direcciones donde la mano se ve (0 a 3) los dedos se enroscan sobre
+# el objeto: el objeto va DETRÁS de la mano. En 4 y 5 la mano queda detrás del torso, así que
+# el objeto se queda delante. Al beber no se aplica: el vaso está en los labios y la mano lo taparía.
+HAND_OVER_ITEM = ("sd", "bd", "hd", "lh", "it", "rh")
+GRIP_ORDERS = {0: HAND_OVER_ITEM, 1: ("sd", "lh", "bd", "hd", "it", "rh"),
+               2: HAND_OVER_ITEM, 3: HAND_OVER_ITEM}
 # Al beber de espaldas (dir 0) la boca queda en el lado lejano de la cabeza: el brazo y el
 # objeto van DETRÁS de la cabeza (igual que ya pasa en 5, 6 y 7). Vale para todos los handitems.
 DRINK_ORDERS = {0: ("sd", "bd", "lh", "rh", "it", "hd")}
